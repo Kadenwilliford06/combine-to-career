@@ -4,6 +4,8 @@ This project predicts whether a drafted NFL player starts 7 or more games in his
 
 Note: player_play.csv is not included in this repo. It is about 147 MB, which is over GitHub's 100 MB file limit. Put it in this folder before running the notebook.
 
+Link to the data: https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data
+
 Files:
 ChillersFinal12_10.ipynb - This was our main notebook. It cleans and transforms the data, trains and compares the models, and saves the best one to model.pkl
 1. model.pkl - This holds our trained logistic regression model
