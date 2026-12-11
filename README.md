@@ -6,11 +6,11 @@ Note: player_play.csv is not included in this repo. It is about 147 MB, which is
 
 Files:
 ChillersFinal12_10.ipynb - This was our main notebook. It cleans and transforms the data, trains and compares the models, and saves the best one to model.pkl
-model.pkl - This holds our trained logistic regression model
-app.py - This is our interactive demo, which uses streamlit
-players.csv - has draft info for 510 NFL players
-combine_results.csv - has NFL Combine measurements and NGS scores for the same players
-player_play.csv - has play-by-play participation data, used to count starts. It is not included.
+1. model.pkl - This holds our trained logistic regression model
+2. app.py - This is our interactive demo, which uses streamlit
+3. players.csv - has draft info for 510 NFL players
+4. combine_results.csv - has NFL Combine measurements and NGS scores for the same players
+5. player_play.csv - has play-by-play participation data, used to count starts. It is not included.
 
 Running the notebook:
 
