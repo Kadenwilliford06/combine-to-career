@@ -7,12 +7,12 @@ Note: player_play.csv is not included in this repo. It is about 147 MB, which is
 Link to the data: https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/data
 
 Files:
-ChillersFinal12_10.ipynb - This was our main notebook. It cleans and transforms the data, trains and compares the models, and saves the best one to model.pkl
-1. model.pkl - This holds our trained logistic regression model
-2. app.py - This is our interactive demo, which uses streamlit
-3. players.csv - has draft info for 510 NFL players
-4. combine_results.csv - has NFL Combine measurements and NGS scores for the same players
-5. player_play.csv - has play-by-play participation data, used to count starts. It is not included.
+1. ChillersFinal12_10.ipynb - This was our main notebook. It cleans and transforms the data, trains and compares the models, and saves the best one to model.pkl
+2. model.pkl - This holds our trained logistic regression model
+3. app.py - This is our interactive demo, which uses streamlit
+4. players.csv - has draft info for 510 NFL players
+5. combine_results.csv - has NFL Combine measurements and NGS scores for the same players
+6. player_play.csv - has play-by-play participation data, used to count starts. It is not included.
 
 Running the notebook:
 
