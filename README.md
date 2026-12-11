@@ -18,7 +18,7 @@ Running the notebook:
 
 (2) To run locally, install the dependencies with pip install pandas numpy matplotlib seaborn scikit-learn jupyter. Then open the notebook with Jupyter Notebook ChillersFinal12_10.ipynb and choose Kernel, then Restart and Run All.
 
-Running the app
+Running the app:
 
 (1) The app needs model.pkl in this folder. Install the dependencies with pip install streamlit pandas numpy scikit-learn, then start it with streamlit run app.py. It opens at http://localhost:8501.
 
